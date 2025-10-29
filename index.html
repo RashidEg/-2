@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #1a1a1a;
+            padding: 20px;
+            color: white;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 15px;
+            background-color: #0078D7;
+            border-radius: 5px;
+            box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.5);
+        }
+        
+        .tiles-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        
+        .tile {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid #444;
+            border-radius: 8px;
+            box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.3);
+            opacity: 0.95;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .tile:hover {
+            opacity: 1;
+            transform: scale(1.05);
+            box-shadow: 0px 8px 15px 0px rgba(0, 0, 0, 0.4);
+        }
+        
+        .tile i {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        
+        .tile-small {
+            width: 150px;
+            height: 150px;
+            font-size: 14px;
+        }
+        
+        .tile-medium {
+            width: 315px;
+            height: 150px;
+            font-size: 18px;
+            flex-direction: row;
+            justify-content: flex-start;
+            text-align: left;
+        }
+        
+        .tile-medium i {
+            margin-right: 15px;
+            margin-bottom: 0;
+        }
+        
+        .tile-large {
+            width: 315px;
+            height: 315px;
+            font-size: 22px;
+        }
+        
+        .tile-large i {
+            font-size: 48px;
+        }
+        
+        .blue { background-color: #0078D7; }
+        .green { background-color: #107C10; }
+        .red { background-color: #D83B01; }
+        .orange { background-color: #FF8C00; }
+        .purple { background-color: #8661C5; }
+        .teal { background-color: #008575; }
+        .magenta { background-color: #E3008C; }
+        .dark-blue { background-color: #004E8C; }
+        .dark-green { background-color: #0F6A0F; }
+        .dark-red { background-color: #A4262C; }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 15px;
+            color: #aaa;
+            font-size: 14px;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+            <div class="tiles-container">
+            <!-- Первый ряд -->
+            <div class="tile tile-small blue">
+                <i class="fas fa-play"></i>
+                <span>Start</span>
+            </div>
+            
+            <div class="tile tile-small green">
+                <i class="fas fa-user"></i>
+                <span>User</span>
+            </div>
+            
+            <div class="tile tile-medium red">
+                <i class="fas fa-envelope"></i>
+                <span>Mail</span>
+            </div>
+            
+            <div class="tile tile-small orange">
+                <i class="fas fa-globe"></i>
+                <span>Chiefsite</span>
+            </div>
+            
+            <!-- Второй ряд -->
+            <div class="tile tile-large purple">
+                <i class="fas fa-cogs"></i>
+                <span>Informal Engineer</span>
+            </div>
+            
+            <div class="tile tile-small teal">
+                <i class="fas fa-tv"></i>
+                <span>Show</span>
+            </div>
+            
+            <div class="tile tile-small magenta">
+                <i class="fas fa-gamepad"></i>
+                <span>Play</span>
+            </div>
+            
+            <!-- Третий ряд -->
+            <div class="tile tile-small dark-blue">
+                <i class="fas fa-phone"></i>
+                <span>Phone</span>
+            </div>
+            
+            <div class="tile tile-medium dark-green">
+                <i class="fas fa-camera"></i>
+                <span>Photos</span>
+            </div>
+            
+            <div class="tile tile-small dark-red">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Maps</span>
+            </div>
+            
+            <!-- Четвертый ряд -->
+            <div class="tile tile-medium blue">
+                <i class="fas fa-music"></i>
+                <span>SoloOne</span>
+            </div>
+            
+            <div class="tile tile-small green">
+                <i class="fas fa-envelope-open"></i>
+                <span>Email</span>
+            </div>
+            
+            <!-- Пятый ряд -->
+            <div class="tile tile-small red">
+                <i class="fas fa-tasks"></i>
+                <span>Managing</span>
+            </div>
+            
+            <div class="tile tile-small orange">
+                <i class="fas fa-chart-line"></i>
+                <span>Finance</span>
+            </div>
+            
+            <div class="tile tile-medium purple">
+                <i class="fas fa-search"></i>
+                <span>Search</span>
+            </div>
+            
+            <!-- Шестой ряд -->
+            <div class="tile tile-small teal">
+                <i class="fas fa-dice"></i>
+                <span>Games</span>
+            </div>
+            
+            <div class="tile tile-small magenta">
+                <i class="fas fa-camera-retro"></i>
+                <span>Camera</span>
+            </div>
+            
+            <div class="tile tile-small dark-blue">
+                <i class="fas fa-tachometer-alt"></i>
+                <span>Dashboard</span>
+            </div>
+            
+            <!-- Седьмой ряд -->
+            <div class="tile tile-medium dark-green">
+                <i class="fas fa-cloud-sun"></i>
+                <span>Weather</span>
+            </div>
+            
+            <div class="tile tile-small dark-red">
+                <i class="fas fa-newspaper"></i>
+                <span>News</span>
+            </div>
+            
+            <!-- Восьмой ряд -->
+            <div class="tile tile-small blue">
+                <i class="fas fa-music"></i>
+                <span>Music</span>
+            </div>
+            
+            <div class="tile tile-small green">
+                <i class="fas fa-video"></i>
+                <span>Video</span>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Обновлено: 01.10.2025</p>
+        </div>
+    </div>
+</body>
+</html>
